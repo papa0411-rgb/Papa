@@ -19,9 +19,6 @@ jobs:
           java-version: '17'
           distribution: 'temurin'
 
-      - name: Set up Android SDK
-        uses: android-actions/setup-android@v3
-
       - name: Set up Gradle
         uses: gradle/actions/setup-gradle@v4
         with:
@@ -34,4 +31,5 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: VisionXHDR-v3-HDR-Atmos-APK
-          path: app/build/outputs/apk/debug/*.apk
+         path: app/build/outputs/apk/debug/*.apk
+
