@@ -15,7 +15,7 @@ jobs:
 
       - name: Unzip project & fix filename
         run: |
-          unzip -o "VisionXHDR-v9.0-AtmosPunch-NaturalSurround.zip" -d .
+          unzip -o "VisionXHDR-v9.2-PrimeUI-CleanLogos-Ready.zip" -d .
 
       - name: Set up JDK 17
         uses: actions/setup-java@v4
@@ -33,5 +33,5 @@ jobs:
       - name: Upload Debug APK
         uses: actions/upload-artifact@v4
         with:
-          name: VisionXHDR-v9.0-AtmosPunch-APK
+          name: VisionXHDR-v9.2-PrimeUI-CleanLogos-APK
           path: VisionXHDR/app/build/outputs/apk/debug/app-debug.apk
