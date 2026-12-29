@@ -1,4 +1,4 @@
-name: Build VISION X HDR V10 APK
+name: Build VISION X HDR V11 ATMOS PRO APK
 
 on:
   push:
@@ -85,10 +85,10 @@ jobs:
           gradle :app:testDebugUnitTest --no-daemon --stacktrace
           gradle :app:assembleDebug --no-daemon --stacktrace
 
-      - name: Upload VISION X HDR V10 Debug APK
+      - name: Upload VISION X HDR V11 Debug APK
         uses: actions/upload-artifact@v4
         with:
-          name: VISION-X-HDR-V10-ULTIMATE-Debug-APK
+          name: VISION-X-HDR-V11-ATMOS-PRO-Debug-APK
           path: ${{ steps.locate.outputs.project_dir }}/app/build/outputs/apk/debug/*.apk
           if-no-files-found: error
           retention-days: 30
@@ -118,11 +118,11 @@ jobs:
           rm -f app/release.jks
           echo "built=true" >> "$GITHUB_OUTPUT"
 
-      - name: Upload VISION X HDR V10 Release APK
+      - name: Upload VISION X HDR V11 Release APK
         if: steps.release_build.outputs.built == 'true'
         uses: actions/upload-artifact@v4
         with:
-          name: VISION-X-HDR-V10-ULTIMATE-Release-APK
+          name: VISION-X-HDR-V11-ATMOS-PRO-Release-APK
           path: ${{ steps.locate.outputs.project_dir }}/app/build/outputs/apk/release/*.apk
           if-no-files-found: error
           retention-days: 30
